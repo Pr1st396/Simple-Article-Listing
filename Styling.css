@@ -1,0 +1,59 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    justify-items: center;
+    padding: 40px;
+}
+h1{
+    color: #000000;
+    max-width: 550px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+.line{
+    display: block;
+    margin: 0 auto;
+}
+
+.article{
+    gap: 60px;
+}
+.sub-container{
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+}
+.content h3{
+    color: #000000;
+    font-size: 20px;
+    font-weight: 600;
+    max-width: 550px;
+}
+.content p{
+    color: #4D5562;
+    font-size: 14px;
+    font-weight: 500;
+}
+.sub-container img{
+    border-radius: 10px;
+    width: 130px;
+    height: 130px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
